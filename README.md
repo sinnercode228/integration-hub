@@ -325,4 +325,7 @@ Adding a connector is one class with `@inbound` or `@outbound` ([`connectors/bas
 
 Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
 
+> Проект в архиве и больше не поддерживается; он делался как самостоятельная работа на демонстрационных данных.
+> Технические разборы теперь лежат в репозитории моего профиля ([relay-redis-lease-queue.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-redis-lease-queue.md), [relay-queue-races.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-queue-races.md) и [relay-lease-fencing.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-lease-fencing.md)), а рецепты для amoCRM переехали в [aioamocrm/examples](https://github.com/sinnercode228/aioamocrm/tree/main/examples).
+
 Relay принимает вебхуки (Tilda, amoCRM, Bitrix24, любой JSON с HMAC-подписью), сохраняет события в SQLite и доставляет их воркером в Telegram, Google Sheets, amoCRM, на почту и во внешние вебхуки. Временные ошибки повторяются с экспоненциальной задержкой, постоянные сразу уходят в dead letters, откуда их можно отправить заново из дашборда. Это демо-проект, а не работа для клиента: все люди и заказы в данных придуманы. Запуск: `pip install -e "backend[dev]" && relay serve` или `docker compose up --build`; что код пока не обрабатывает, перечислено в разделе «Not handled yet».

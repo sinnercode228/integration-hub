@@ -1,5 +1,8 @@
 # Relay
 
+> This project is archived and no longer maintained; it was a standalone project built on sample data.
+> The technical write-ups now live in my profile repository ([relay-redis-lease-queue.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-redis-lease-queue.md), [relay-queue-races.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-queue-races.md) and [relay-lease-fencing.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-lease-fencing.md)), and the amoCRM recipes moved to [aioamocrm/examples](https://github.com/sinnercode228/aioamocrm/tree/main/examples).
+
 [![CI](https://github.com/sinnercode228/integration-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/sinnercode228/integration-hub/actions/workflows/ci.yml)
 
 Relay receives webhooks and fans them out to destinations. A source can be Tilda, amoCRM, Bitrix24 or any system that signs its JSON with an `X-Relay-Signature` header (HMAC-SHA256); destinations are Telegram, Google Sheets, amoCRM, email over SMTP and outgoing webhooks. Each delivery runs as a separate job with its own retries, and anything that never gets through waits in dead letters, with its attempt history, until someone replays it. The backend is FastAPI and httpx, events are stored in SQLite, the queue lives in Redis or in process memory, and routes and field mapping are in one YAML file. The dashboard is React 19 and TypeScript.

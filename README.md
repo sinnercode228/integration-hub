@@ -323,7 +323,7 @@ Adding a connector is one class with `@inbound` or `@outbound` ([`connectors/bas
 
 ---
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
 
 > Проект в архиве и больше не поддерживается; он делался как самостоятельная работа на демонстрационных данных.
 > Технические разборы теперь лежат в репозитории моего профиля ([relay-redis-lease-queue.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-redis-lease-queue.md), [relay-queue-races.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-queue-races.md) и [relay-lease-fencing.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/relay-lease-fencing.md)), а рецепты для amoCRM переехали в [aioamocrm/examples](https://github.com/sinnercode228/aioamocrm/tree/main/examples).
